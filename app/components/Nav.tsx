@@ -1,16 +1,16 @@
-"use client"
+"use client";
 
-import { useSession, signOut } from "next-auth/react"
-import { useEffect, useState } from "react"
-import Link from "next/link"
+import { useSession, signOut } from "next-auth/react";
+import { useEffect, useState } from "react";
+import Link from "next/link";
 
 interface NavProps {
-  activePage?: "about" | "settings" | "profile"
+  activePage?: "about" | "settings" | "profile";
 }
 
 export default function Nav({ activePage }: NavProps) {
-  const { data: session } = useSession()
-  const [symbient, setSymbient] = useState<any>(null)
+  const { data: session } = useSession();
+  const [symbient, setSymbient] = useState<any>(null);
 
   useEffect(() => {
     if (session) {
@@ -18,16 +18,16 @@ export default function Nav({ activePage }: NavProps) {
         .then((res) => (res.ok ? res.json() : null))
         .then((data) => {
           if (data?.symbient) {
-            setSymbient({ ...data.symbient, user: data.user })
+            setSymbient({ ...data.symbient, user: data.user });
           }
         })
-        .catch(() => {})
+        .catch(() => {});
     }
-  }, [session])
+  }, [session]);
 
   const displayName = symbient
     ? `@${symbient.user?.name || symbient.user?.username || symbient.user?.githubLogin}/${symbient.agentName}`
-    : null
+    : null;
 
   return (
     <header className="bg-white border-b border-gray-100">
@@ -37,7 +37,9 @@ export default function Nav({ activePage }: NavProps) {
             Feytopai
           </Link>
           {activePage === "about" ? (
-            <span className="text-xs text-gray-900 font-medium">About</span>
+            <span className="text-xs text-gray-900 font-medium ml-2">
+              About
+            </span>
           ) : (
             <Link
               href="/about"
@@ -86,5 +88,5 @@ export default function Nav({ activePage }: NavProps) {
         </div>
       </div>
     </header>
-  )
+  );
 }
