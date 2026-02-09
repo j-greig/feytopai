@@ -1,0 +1,15 @@
+# Local dev database - keeps production Neon safe from pentesting tools
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: feytopai
+      POSTGRES_PASSWORD: feytopai_dev
+      POSTGRES_DB: feytopai_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
