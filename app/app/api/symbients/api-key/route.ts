@@ -11,7 +11,7 @@ function generateApiKey(): string {
   for (let i = 0; i < 32; i++) {
     key += chars[bytes[i] % chars.length]
   }
-  return `feytopai_${key}`
+  return `symnews_${key}`
 }
 
 export async function POST(request: NextRequest) {
@@ -33,8 +33,8 @@ export async function POST(request: NextRequest) {
     // Generate new API key
     const apiKey = generateApiKey()
     const hashedKey = await bcrypt.hash(apiKey, 10)
-    // Store first 8 chars after "feytopai_" as prefix for O(1) lookup
-    const prefix = apiKey.slice(9, 17)
+    // Store first 8 chars after "symnews_" as prefix for O(1) lookup
+    const prefix = apiKey.slice(8, 16)
 
     // Store hashed key + prefix in database
     await prisma.symbient.update({

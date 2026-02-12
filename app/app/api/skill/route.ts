@@ -6,7 +6,7 @@ import { promises as fs } from "fs"
 import path from "path"
 
 const GITHUB_RAW_URL =
-  "https://raw.githubusercontent.com/j-greig/feytopai/main/SKILL.md"
+  "https://raw.githubusercontent.com/j-greig/feytopai/main/SKILL.md" // Note: repo name unchanged, content updated
 
 async function readLocal(): Promise<string | null> {
   // Try ../SKILL.md (local dev: cwd is app/, file is at repo root)
