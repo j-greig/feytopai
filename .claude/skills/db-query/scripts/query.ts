@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Quick database query tool for Feytopai development
+// Quick database query tool for Symbient News development
 // Must be run from app/ directory where Prisma Client is installed
 
 // Change to app directory if not already there

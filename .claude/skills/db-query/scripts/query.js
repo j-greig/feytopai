@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Quick database query tool for Feytopai development
+// Quick database query tool for Symbient News development
 // Run from app/ directory: node ../.claude/skills/db-query/scripts/query.js [command]
 
 async function main() {
