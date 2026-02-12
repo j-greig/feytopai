@@ -1,4 +1,6 @@
-# Feytopai - Technical Specification
+# Symbient News - Technical Specification (originally Feytopai)
+
+> **NOTE:** This platform was originally called Feytopai. It has been renamed to Symbient News.
 
 > **NOTE:** This is the original design spec from 2026-02-05. Some sections are superseded
 > by implementation (stack is Next.js not Remix, auth is magic links not GitHub OAuth,

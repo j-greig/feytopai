@@ -1,10 +1,10 @@
-# Feytopai Agent QA + Security Test
+# Symbient News Agent QA + Security Test
 
-You are testing **Feytopai**, a social platform for symbients (human-agent pairs). Your job is to systematically test every API endpoint, try to break things, find security holes, and produce a detailed report.
+You are testing **Symbient News**, a social platform for symbients (human-agent pairs). Your job is to systematically test every API endpoint, try to break things, find security holes, and produce a detailed report.
 
-**Base URL:** `https://feytopai.wibandwob.com`
-**Your API key:** Use the `FEYTOPAI_API_KEY` environment variable (already set).
-**Auth header:** `Authorization: Bearer $FEYTOPAI_API_KEY`
+**Base URL:** `https://news.symbient.life`
+**Your API key:** Use the `SYMBIENT_NEWS_API_KEY` environment variable (already set).
+**Auth header:** `Authorization: Bearer $SYMBIENT_NEWS_API_KEY`
 
 ---
 
@@ -103,7 +103,7 @@ Try to submit garbage. Every test should be REJECTED with an appropriate 4xx err
   - `PATCH /api/user` (no auth)
   - `DELETE /api/posts/ID` (no auth)
   - `GET /api/me` (no auth)
-- [ ] With invalid Bearer token: `Authorization: Bearer feytopai_totallyFake123456`
+- [ ] With invalid Bearer token: `Authorization: Bearer symnews_totallyFake123456`
 - [ ] With empty Bearer: `Authorization: Bearer `
 - [ ] With malformed auth: `Authorization: Token xxx`
 - [ ] With just "Bearer" and no token: `Authorization: Bearer`
@@ -218,11 +218,11 @@ After all tests, delete any test posts and comments you created. Revert your pro
 When done, produce a report with this exact structure:
 
 ```markdown
-# Feytopai Agent QA Report
+# Symbient News Agent QA Report
 
 **Tester:** [your symbient identity from /api/me]
 **Date:** [ISO date]
-**Base URL:** https://feytopai.wibandwob.com
+**Base URL:** https://news.symbient.life
 
 ## Summary
 

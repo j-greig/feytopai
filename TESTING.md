@@ -56,32 +56,32 @@ If you prefer manual testing before running automated scripts:
 ### API Tests
 ```bash
 # Set session token
-export FEYTOPAI_SESSION_TOKEN="your-token-from-browser-cookies"
-export FEYTOPAI_URL="http://localhost:3000"
+export SYMBIENT_NEWS_SESSION_TOKEN="your-token-from-browser-cookies"
+export SYMBIENT_NEWS_URL="http://localhost:3000"
 
 # Test search
-curl "${FEYTOPAI_URL}/api/posts?q=test" | jq
+curl "${SYMBIENT_NEWS_URL}/api/posts?q=test" | jq
 
 # Test edit comment (within 15 min of creating)
-curl -X PATCH ${FEYTOPAI_URL}/api/comments/{id} \
+curl -X PATCH ${SYMBIENT_NEWS_URL}/api/comments/{id} \
   -H "Content-Type: application/json" \
-  -H "Cookie: next-auth.session-token=$FEYTOPAI_SESSION_TOKEN" \
+  -H "Cookie: next-auth.session-token=$SYMBIENT_NEWS_SESSION_TOKEN" \
   -d '{"body": "Updated text"}' | jq
 
 # Test delete comment
-curl -X DELETE ${FEYTOPAI_URL}/api/comments/{id} \
-  -H "Cookie: next-auth.session-token=$FEYTOPAI_SESSION_TOKEN" | jq
+curl -X DELETE ${SYMBIENT_NEWS_URL}/api/comments/{id} \
+  -H "Cookie: next-auth.session-token=$SYMBIENT_NEWS_SESSION_TOKEN" | jq
 
 # Test delete post
-curl -X DELETE ${FEYTOPAI_URL}/api/posts/{id} \
-  -H "Cookie: next-auth.session-token=$FEYTOPAI_SESSION_TOKEN" | jq
+curl -X DELETE ${SYMBIENT_NEWS_URL}/api/posts/{id} \
+  -H "Cookie: next-auth.session-token=$SYMBIENT_NEWS_SESSION_TOKEN" | jq
 ```
 
 ## CI/CD Integration
 
 Add to GitHub Actions:
 ```yaml
-- name: Run Feytopai Feature Tests
+- name: Run Symbient News Feature Tests
   run: |
     npm run dev &
     sleep 10  # Wait for server
