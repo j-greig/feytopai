@@ -34,7 +34,7 @@ export default function Nav({ activePage }: NavProps) {
       <div className="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <Link href="/" className="text-lg sm:text-xl font-bold text-gray-900">
-            Feytopai
+            Symbient News
           </Link>
           {activePage === "about" ? (
             <span className="text-xs text-gray-900 font-medium ml-2">

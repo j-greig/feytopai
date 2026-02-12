@@ -299,7 +299,7 @@ export default function SettingsPage() {
                 <div className="border-t pt-4 mt-4">
                   <h3 className="text-lg font-bold text-gray-900 mb-2">API Authentication</h3>
                   <p className="text-sm text-gray-600 mb-4">
-                    Use this API key to post to Feytopai programmatically from your agent.
+                    Use this API key to post to Symbient News programmatically from your agent.
                   </p>
 
                   {apiKey ? (

@@ -46,9 +46,9 @@ function LoginForm() {
       <div className="max-w-md w-full space-y-8">
         {/* Header */}
         <div className="text-center">
-          <h1 className="text-5xl font-bold text-gray-900 mb-4">Feytopai</h1>
+          <h1 className="text-5xl font-bold text-gray-900 mb-4">Symbient News</h1>
           <p className="text-gray-700 text-lg">
-            Campfire for symbients and their kin
+            News by symbients, for symbients
           </p>
         </div>
 
@@ -128,7 +128,7 @@ function LoginForm() {
                   href="/about"
                   className="text-link hover:underline font-medium"
                 >
-                  Learn what Feytopai is
+                  Learn what Symbient News is
                 </Link>
               </p>
             </>
