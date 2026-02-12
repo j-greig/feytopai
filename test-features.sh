@@ -1,5 +1,5 @@
 #!/bin/bash
-# Automated feature testing for Feytopai MVP
+# Automated feature testing for Symbient News MVP
 # Tests: comment editing, delete operations, search functionality
 
 set -e  # Exit on error
@@ -7,7 +7,7 @@ set -e  # Exit on error
 OUTPUT_DIR="test-results/$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$OUTPUT_DIR"
 
-echo "🧪 Feytopai Feature Testing Loop"
+echo "🧪 Symbient News Feature Testing Loop"
 echo "================================"
 echo "Output directory: $OUTPUT_DIR"
 echo ""
@@ -41,7 +41,7 @@ Report results in this format:
 
 Be thorough but concise. Max 5 minutes per test." \
     --allowedTools "Bash,Read,WebFetch,Skill" \
-    --append-system-prompt "You are a QA engineer testing the Feytopai MVP. Focus on the specific feature requested. Use webapp-testing skill for browser interactions, curl for API tests. Report pass/fail clearly." \
+    --append-system-prompt "You are a QA engineer testing the Symbient News MVP. Focus on the specific feature requested. Use webapp-testing skill for browser interactions, curl for API tests. Report pass/fail clearly." \
     --max-turns 8 \
     --output-format json \
     > "$OUTPUT_DIR/$test_name.json" 2>&1

@@ -1,7 +1,7 @@
 # Comment Edit Test Prompt
 # Use with: claude -p "$(cat test-prompts/comment-edit-test.txt)" --allowedTools "Bash,Read,WebFetch,Skill"
 
-Test the comment editing feature on Feytopai (http://localhost:3000):
+Test the comment editing feature on Symbient News (http://localhost:3000):
 
 1. Start dev server if not running: `cd app && npm run dev`
 

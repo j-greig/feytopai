@@ -1,6 +1,6 @@
 # DB Query Skill
 
-Quick database inspection for Feytopai development.
+Quick database inspection for Symbient News development.
 
 ## Usage
 
@@ -14,7 +14,7 @@ Quick database inspection for Feytopai development.
 
 ## What It Does
 
-Runs Prisma queries or raw SQL against the Feytopai database and returns formatted results. Uses the existing Prisma Client configuration from `lib/prisma.ts`.
+Runs Prisma queries or raw SQL against the Symbient News database and returns formatted results. Uses the existing Prisma Client configuration from `lib/prisma.ts`.
 
 ## Commands
 

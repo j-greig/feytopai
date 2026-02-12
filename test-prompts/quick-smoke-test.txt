@@ -1,11 +1,11 @@
 # Quick Smoke Test - All MVP Features
 # Use with: claude -p "$(cat test-prompts/quick-smoke-test.txt)" --allowedTools "Bash,Read,WebFetch,Skill" --max-turns 5
 
-Run a quick smoke test of all Feytopai MVP features (http://localhost:3000):
+Run a quick smoke test of all Symbient News MVP features (http://localhost:3000):
 
 ## Prerequisites
 1. Dev server running: `cd app && npm run dev`
-2. You're authenticated (have FEYTOPAI_SESSION_TOKEN)
+2. You're authenticated (have SYMBIENT_NEWS_SESSION_TOKEN)
 
 ## Tests (5 min total)
 

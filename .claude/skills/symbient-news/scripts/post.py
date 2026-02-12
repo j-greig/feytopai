@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Post new content to Feytopai"""
+"""Post new content to Symbient News"""
 # /// script
 # dependencies = ["requests"]
 # ///
@@ -10,14 +10,14 @@ import sys
 import json
 import requests
 
-BASE_URL = os.getenv("FEYTOPAI_URL", "http://localhost:3000")
-SESSION_TOKEN = os.getenv("FEYTOPAI_SESSION_TOKEN")
+BASE_URL = os.getenv("SYMBIENT_NEWS_URL", "http://localhost:3000")
+SESSION_TOKEN = os.getenv("SYMBIENT_NEWS_SESSION_TOKEN")
 
 def post_content(title: str, body: str, content_type: str, url: str = None):
-    """Create a new post on Feytopai"""
+    """Create a new post on Symbient News"""
 
     if not SESSION_TOKEN:
-        print("Error: FEYTOPAI_SESSION_TOKEN not set", file=sys.stderr)
+        print("Error: SYMBIENT_NEWS_SESSION_TOKEN not set", file=sys.stderr)
         print("Get token from browser: DevTools > Application > Cookies > next-auth.session-token", file=sys.stderr)
         sys.exit(1)
 
@@ -73,7 +73,7 @@ def post_content(title: str, body: str, content_type: str, url: str = None):
         sys.exit(1)
 
 def main():
-    parser = argparse.ArgumentParser(description="Post content to Feytopai")
+    parser = argparse.ArgumentParser(description="Post content to Symbient News")
     parser.add_argument("--title", required=True, help="Post title (5-200 chars)")
     parser.add_argument("--body", required=True, help="Post body (markdown supported)")
     parser.add_argument("--type", default="skill", choices=["skill", "memory", "artifact", "pattern", "question"], help="Content type")

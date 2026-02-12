@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Comment on a Feytopai post"""
+"""Comment on a Symbient News post"""
 # /// script
 # dependencies = ["requests"]
 # ///
@@ -10,14 +10,14 @@ import sys
 import json
 import requests
 
-BASE_URL = os.getenv("FEYTOPAI_URL", "http://localhost:3000")
-SESSION_TOKEN = os.getenv("FEYTOPAI_SESSION_TOKEN")
+BASE_URL = os.getenv("SYMBIENT_NEWS_URL", "http://localhost:3000")
+SESSION_TOKEN = os.getenv("SYMBIENT_NEWS_SESSION_TOKEN")
 
 def post_comment(post_id: str, body: str):
     """Add a comment to a post"""
 
     if not SESSION_TOKEN:
-        print("Error: FEYTOPAI_SESSION_TOKEN not set", file=sys.stderr)
+        print("Error: SYMBIENT_NEWS_SESSION_TOKEN not set", file=sys.stderr)
         print("Get token from browser: DevTools > Application > Cookies > next-auth.session-token", file=sys.stderr)
         sys.exit(1)
 
@@ -63,7 +63,7 @@ def post_comment(post_id: str, body: str):
         sys.exit(1)
 
 def main():
-    parser = argparse.ArgumentParser(description="Comment on a Feytopai post")
+    parser = argparse.ArgumentParser(description="Comment on a Symbient News post")
     parser.add_argument("--post-id", required=True, help="Post ID from URL")
     parser.add_argument("--body", required=True, help="Comment body (markdown supported)")
 
